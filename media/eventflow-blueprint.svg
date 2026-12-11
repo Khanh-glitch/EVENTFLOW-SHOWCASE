@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="449" viewBox="0 0 1200 449" role="img" aria-labelledby="title desc">
+<title id="title">EventFlow</title><desc id="desc">Industrial process drawing of an event-production workflow connecting brief, scope, quantities, estimate and review.</desc>
+<defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#374a67" stroke-opacity=".6" /></pattern><linearGradient id="base" x2="1" y2="1"><stop stop-color="#152741"/><stop offset="1" stop-color="#111725"/></linearGradient><linearGradient id="flow"><stop stop-color="#f9ae5f"/><stop offset=".5" stop-color="#ffcf83"/><stop offset="1" stop-color="#ffae50"/></linearGradient></defs>
+<rect width="1200" height="449" rx="10" fill="url(#base)"/>
+<rect x="28" y="27" width="1144" height="395" fill="none" stroke="#61718c"/>
+<path d="M28 75H1172M28 369H1172M615 75V369M838 369V422M1032 369V422" stroke="#61718c" fill="none"/>
+<rect x="616" y="76" width="555" height="292" fill="url(#grid)"/>
+<text x="63" y="57" fill="#b7c5db" font-family="monospace" font-size="15" font-weight="bold" letter-spacing="4">FIELD RECORD / EVENT PRODUCTION</text>
+<text x="1136" y="57" text-anchor="end" fill="#ffbb70" font-family="monospace" font-size="15" letter-spacing="3">FIG 01 / FLOW</text>
+<text x="65" y="183" fill="#f0f3fa" font-family="Trebuchet MS, Segoe UI,sans-serif" font-size="83" font-weight="700" letter-spacing="-3">EventFlow</text>
+<text x="71" y="237" fill="#ffbe70" font-family="Georgia,serif" font-size="28">One reviewable plan</text>
+<text x="71" y="273" fill="#b6c6dc" font-family="Georgia,serif" font-size="27">from brief to estimate</text>
+<path d="M72 321h189m15 0h18" stroke="#ffb766" opacity=".78" stroke-width="2"/>
+<g fill="none" stroke="url(#flow)" stroke-width="3" stroke-linejoin="round"><path d="M661 286H718L752 227H801L835 168H886L918 227H973L1010 168H1101"/><path d="m1085 154 16 14-16 14"/></g>
+<g fill="#172436" stroke="#ffc376" stroke-width="3"><circle cx="661" cy="286" r="7"/><circle cx="752" cy="227" r="7"/><circle cx="835" cy="168" r="7"/><circle cx="918" cy="227" r="7"/><circle cx="1010" cy="168" r="7"/></g>
+<g fill="#e5ebf7" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="1"><text x="642" y="321">01 BRIEF</text><text x="700" y="205">02 SCOPE</text><text x="816" y="142">03 BOQ</text><text x="896" y="261">04 ESTIMATE</text><text x="992" y="142">05 REVIEW</text></g>
+<g fill="#b7c5d9" font-family="monospace" font-size="14" letter-spacing="3"><text x="62" y="403">WORKFLOW STUDY  /  NOT A CLIENT DOCUMENT</text><text x="867" y="403">OPERATIONS</text><text x="1058" y="403">01 – 05</text></g>
+</svg>
